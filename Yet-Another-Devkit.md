@@ -74,7 +74,7 @@ The nails and claws use the following material:
 
 **/mt_c0201b0001_clawsies.mtrl**
 
-A mesh devkit for the nails can be found in the **Resources** collection.
+A mesh devkit for the nails can be found in the [Resources](https://github.com/Arrenval/Yet-Another-Devkit/wiki/Yet-Another-Devkit#resources) collection.
 
 
 ### Feet
@@ -86,7 +86,7 @@ The nails and claws use the following material:
 
 **/mt_c0201b0001_clawsies.mtrl**
 
-A mesh devkit for the nails can be found in the **Resources** collection.
+A mesh devkit for the nails can be found in the [Resources](https://github.com/Arrenval/Yet-Another-Devkit/wiki/Yet-Another-Devkit#resources) collection.
 
 
 ### Mannequin
