@@ -51,6 +51,7 @@ This contains the torso meshes. Use the table below when setting attributes and 
 |   0.3  |  Wrists |
 
 The piercings use the following material:
+
 **/mt_c0201b0001_piercings.mtrl**
 
 
