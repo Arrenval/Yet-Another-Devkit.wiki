@@ -44,7 +44,7 @@ This contains the skeleton to be used with your mods. It comes with several anim
 This contains the torso meshes. Use the table below when setting attributes and importing into TexTools. The nipple piercings are in their own collection and will toggle depending on the chest size that is active. The controller mesh is the Torso part.
 
 |  Part  |  Chest  |
-| ------ | ------- |
+| :----: | :-----: |
 |   0.0  |  Neck   |
 |   0.1  |  Torso  |
 |   0.2  |  Elbows |
@@ -58,7 +58,7 @@ The piercings use the following material:
 This contains the leg meshes. Use the table below when setting attributes and importing into TexTools. Pubes are in their own collection and include the regular pubes and Better Pube Framework.
 
 |  Part  |  Chest  |
-| ------ | ------- |
+| :----: | :-----: |
 |   0.0  |  Waist  |
 |   0.1  |  Knees  |
 |   0.2  |  Shins  |
@@ -102,3 +102,6 @@ This collection contains several other collections that either make the devkit w
 
 **Other:**  Pose skeleton can be used with plugins that allow you to load pose files from various posing tools.Nail Kit can be used in Substance Painter to paint designs for all the available shapes.
 
+
+# Yet Another Shape
+For details on each devkit panel, please see the [Yet Another Shape wiki page](https://github.com/Arrenval/Yet-Another-Devkit/wiki/Yet-Another-Shape)
