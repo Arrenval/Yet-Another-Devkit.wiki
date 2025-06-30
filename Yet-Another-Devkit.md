@@ -68,7 +68,9 @@ This contains the leg meshes. Use the table below when setting attributes and im
 This contains the hand mesh as well as separate collections for Clawsies and Nails. The regular Nails are supposed to be exported all together and used alongside metadata attributes to toggle the practical nails.
 
 The nails and claws use the following material:
+
 **/mt_c0201b0001_yafinger.mtrl**
+
 **/mt_c0201b0001_clawsies.mtrl**
 
 A mesh devkit for the nails can be found in the **Resources** collection.
@@ -78,7 +80,9 @@ A mesh devkit for the nails can be found in the **Resources** collection.
 This contains the feet mesh as well as collections for the Clawsies and Nails.
 
 The nails and claws use the following material:
+
 **/mt_c0201b0001_yatoe.mtrl**
+
 **/mt_c0201b0001_clawsies.mtrl**
 
 A mesh devkit for the nails can be found in the **Resources** collection.
@@ -104,4 +108,4 @@ This collection contains several other collections that either make the devkit w
 
 
 # Yet Another Shape
-For details on each devkit panel, please see the [Yet Another Shape wiki page](https://github.com/Arrenval/Yet-Another-Devkit/wiki/Yet-Another-Shape)
+For details on each devkit panel, please see the [Yet Another Shape](https://github.com/Arrenval/Yet-Another-Devkit/wiki/Yet-Another-Shape) wiki page.
