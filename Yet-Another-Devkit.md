@@ -1,7 +1,7 @@
 # Yet Another Devkit
 _Remember to allow script execution when opening the devkit. I would advise against allowing it unconditionally. Always verify that you have downloaded .blend files with scripts from a trusted source before running them._
 
-This guide is currently for the testing version of the devkit found in the [#wip](https://discord.com/channels/1008790440708931776/1012576400236085308) channel of [my server](https://discord.gg/qEKqwYGsnr).
+This guide is currently for the testing version of the devkit found in the [#wip](https://discord.com/channels/1008790440708931776/1012576400236085308) channel of [my discord server](https://discord.gg/qEKqwYGsnr).
 
 
 
